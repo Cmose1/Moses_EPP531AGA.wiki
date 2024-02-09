@@ -63,35 +63,51 @@ crtl-X
 #
 #15. Count the number of genes in the file "mgGenes.txt".
 #
+`cat mgGenes.txt | grep "MG" | wc -l`
+##525
 #
 #16. List the first 10 and last 10 lines of file "mgGenes.txt".
 #
+`head mgGenes.txt`
+`tail mgGenes.txt`
 #
 #17. Count the no. of genes on positive strand in "mgGenes.txt".
 #
+``cat mgGenes.txt | grep "+" | wc -l``
+##299
 #
 #18. Count the no. of genes on negative strand in "mgGenes.txt".
 #
+`cat mgGenes.txt | grep "-" | wc -l```
+##227
 #
 #19. Compare it to the number of gene.
 #
+##526
 #
 #20. Find the flaw.
 #
+``
 #
 #21. Edit the file "mgGenes.txt". in the text editor and repeat step 17 & 18 and count the number of genes again.
 #
+``
 #
 #22. Extract the "+" genes excluding the gene names into new file "Plus_genes.txt".
 #
+```
 #
 #23. Extract the "-" genes excluding the gene names into new file "Minus_genes.txt".
 #
+``
 #
 #24. Count the number of genes again in both the files.
 #
+``
 #
 #25. Extract line 250 from the file "mgGenes.txt".
 #
+``
 #
 #26. Exit the screen.
+## press Q
