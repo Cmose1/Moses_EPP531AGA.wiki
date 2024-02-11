@@ -87,7 +87,7 @@ crtl-X
 #
 #20. Find the flaw.
 #
-``
+`cut -f 5 mgGenes.txt |grep "-" #some of the genes have "-" in the name which causes the error`
 #
 #21. Edit the file "mgGenes.txt". in the text editor and repeat step 17 & 18 and count the number of genes again.
 #
