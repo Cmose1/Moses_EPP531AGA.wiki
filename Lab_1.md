@@ -78,12 +78,12 @@ crtl-X
 #
 #18. Count the no. of genes on negative strand in "mgGenes.txt".
 #
-`cat mgGenes.txt | grep "-" | wc -l```
-##227
+`cat mgGenes.txt | grep "-" | wc -l`
+`##227`
 #
 #19. Compare it to the number of gene.
 #
-##526
+`##526`
 #
 #20. Find the flaw.
 #
