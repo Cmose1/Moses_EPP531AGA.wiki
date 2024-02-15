@@ -1,3 +1,26 @@
+`dnvjsdv
+vd
+vdsvsdv
+vvvvvvvvvvvvvvvvvvvsd
+
+v
+dvvvvvvvvvv`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #1.Create a new screen named "LAB_1".
 #
 `screen -S LAB_1`
