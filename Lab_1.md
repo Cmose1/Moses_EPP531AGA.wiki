@@ -1,26 +1,24 @@
 ````
-`screen -S LAB_1` #create new screen
+screen -S LAB_1 #create new screen
 
-`cd moses`
+cd moses
 
-`mkdir Commandline_Lab` #create lab 1 directory 
+mkdir Commandline_Lab #create lab 1 directory 
 
-`cd Commandline_Lab` #change into new directory
+cd Commandline_Lab #change into new directory
 
-`ls -l` #check contents of new directory
+ls -l #check contents of new directory
 
-`nano Text_1.txt` #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
+nano Text_1.txt #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
 
 
-`press crtl-x` #saves .txt file to directory
+##press crtl-x ##saves .txt file to directory
 
-`mv Text_1.txt Myfile_1.txt ` #renames file 
+mv Text_1.txt Myfile_1.txt  #renames file 
 
-`scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt .` #exports file to local computer
+scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt . #exports file to local computer ##BE SURE TO INCLUDE PERIOD AT THE END OF THIS LINE
 
-`rm Myfile_1.txt` #deletes file from project directory
-``
-``
+rm Myfile_1.txt #deletes file from project directory
 
 
 
@@ -29,10 +27,7 @@
 
 
 
-#
-#9. Delete the file "Myfile_1.txt".
-#
-`rm Myfile_1.txt`
+
 #
 #10. Import the file "Myfile_1.txt" from local to Sphinx.
 #
