@@ -1,5 +1,7 @@
 `screen -S LAB_1`
+
 `cd moses`
+
 `mkdir Commandline_Lab`
 ``
 ``
