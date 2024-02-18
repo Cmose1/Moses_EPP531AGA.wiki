@@ -28,26 +28,42 @@ rm Myfile_1.txt #deletes file from project directory
       ##open new terminal connected to mobaxterm home directory
 
 cd Desktop
-scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #downloads file from local computer and stores in specified directory
-#
-#11. Download the data onto your computer. [Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
-#
-##save data folder to desktop as Lab1Data
-#
-#12. Import the folder to the current working directory.
-#
-##from home terminal, not sphinx terminal
-`scp -r Lab1Data cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/`
-#
-#13. count the number of files in the folder.
-#
-##return to sphinx terminal
-`pwd #to ensure still working in correct directory with file`
-`ls | wc -l`
-#
-#14. Peek into the file named "mgGenes.txt".
-#
-`less mgGenes.txt`
+
+scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #downloads file from local computer and 
+stores in specified directory
+
+
+
+####Data downloaded from link in assignment page, saved to desktop as Lab1Data
+#### DATA LINK:: [Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
+
+
+
+##To import data into project directory, first enter terminal previously set to "desktop" directory
+
+scp -r Lab1Data cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #loads files from desktop to project directory
+
+
+
+##RETURN TO SPHINX TERMINAL
+
+
+
+pwd #check that you have returned to correct project directory
+
+ls | wc -l #Counts the number of files in the data folder
+
+less mgGenes.txt #peek into selected file
+
+
+
+cat mgGenes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 525
+
+
+
+
+
+
 #
 #15. Count the number of genes in the file "mgGenes.txt".
 #
