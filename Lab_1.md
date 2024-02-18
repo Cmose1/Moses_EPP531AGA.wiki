@@ -2,11 +2,19 @@
 
 `cd moses`
 
-`mkdir Commandline_Lab`
+`mkdir Commandline_Lab` #create lab 1 directory 
+
+`cd Commandline_Lab` #change into new directory
+
+`ls -l` #check contents of new directory
+
+`nano Text_1.txt` #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
+
+
+
 ``
 ``
 ``
-``
 
 
 
@@ -14,23 +22,10 @@
 
 
 
-#1.Create a new screen named "LAB_1".
-#
-`screen -S LAB_1`
-#
-#2. Create a new directory named "Commandline_Lab".
-#
+
 
 #
-#3. Change into the directory you just created.
-#
-`cd Commandline_Lab`
-#
-#4. Check the contents of the directory
-#
-`ls -l`
-#
-#5. Make a text file named "Text_1.txt" and write "Welcome to Applied Genome Analytics" into it.
+#5. Make a text file named "Text_1.txt" and write 
 #
 `nano Text_1.txt`
 #
