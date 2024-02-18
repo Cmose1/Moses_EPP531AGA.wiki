@@ -1,4 +1,6 @@
 `screen -S LAB_1`
+`cd moses`
+`mkdir Commandline_Lab`
 ``
 ``
 ``
@@ -16,8 +18,7 @@
 #
 #2. Create a new directory named "Commandline_Lab".
 #
-`cd moses`
-`mkdir Commandline_Lab`
+
 #
 #3. Change into the directory you just created.
 #
