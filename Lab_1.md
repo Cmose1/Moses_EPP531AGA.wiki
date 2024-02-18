@@ -21,20 +21,14 @@ scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandl
 rm Myfile_1.txt #deletes file from project directory
 
 
+###TO IMPORT FILE FROM DESKTOP 
 
+   ##check file is on desktop 
 
+      ##open new terminal connected to mobaxterm home directory
 
-
-
-
-
-#
-#10. Import the file "Myfile_1.txt" from local to Sphinx.
-#
-##check file is on desktop
-##open new terminal connected to mobaxterm home directory
-`cd Desktop`
-`scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ `
+cd Desktop
+scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #downloads file from local computer and stores in specified directory
 #
 #11. Download the data onto your computer. [Data](https://drive.google.com/drive/folders/16h_3oraFxa86hLOPIledpJvVLznD1qlj?usp=sharing)
 #
