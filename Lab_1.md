@@ -11,10 +11,15 @@
 `nano Text_1.txt` #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
 
 
+`press crtl-x` #saves .txt file to directory
 
+`mv Text_1.txt Myfile_1.txt ` #renames file 
+
+`scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt .` #exports file to local computer
+
+`rm Myfile_1.txt` #deletes file from project directory
 ``
 ``
-``
 
 
 
@@ -23,23 +28,6 @@
 
 
 
-
-#
-#5. Make a text file named "Text_1.txt" and write 
-#
-`nano Text_1.txt`
-#
-#6. Save the file.
-#
-crtl-X
-#
-#7. Rename the file to "Myfile_1.txt".
-#
-`mv Text_1.txt Myfile_1.txt `
-#
-#8. Export the file from Sphinx to your Local computer.
-#
-`scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt .`
 #
 #9. Delete the file "Myfile_1.txt".
 #
