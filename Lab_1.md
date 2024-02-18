@@ -1,19 +1,8 @@
-`dnvjsdv
-vd
-vdsvsdv
-vvvvvvvvvvvvvvvvvvvsd
-
-v
-dvvvvvvvvvv`
-
-
-
-
-
-
-
-
-
+`screen -S LAB_1`
+``
+``
+``
+``
 
 
 
