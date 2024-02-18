@@ -73,40 +73,35 @@ cat mgGenes.txt | grep "-" | wc -l #counts number of genes on negative strand in
     ###This would mean that there are 526 genes in this file, which we know to be false due to previously confirming that there are 525 genes in this file
 
 
+cut -f 5 mgGenes.txt |grep "-" #A gene has "-" in its name which causes the error
+
+nano mgGenes.txt #offending get is Mg_473, change gene name and remove dash
 
 
-#18. Count the no. of genes on negative strand in "mgGenes.txt".
-#
-`cat mgGenes.txt | grep "-" | wc -l`
-`##227`
-#
-#19. Compare it to the number of gene.
-#
-`##526`
-#
-#20. Find the flaw.
-#
-`cut -f 5 mgGenes.txt |grep "-" #some of the genes have "-" in the name which causes the error`
-#
-#21. Edit the file "mgGenes.txt". in the text editor and repeat step 17 & 18 and count the number of genes again.
-#
-``
-#
-#22. Extract the "+" genes excluding the gene names into new file "Plus_genes.txt".
-#
-```
-#
-#23. Extract the "-" genes excluding the gene names into new file "Minus_genes.txt".
-#
-``
-#
-#24. Count the number of genes again in both the files.
-#
-``
-#
-#25. Extract line 250 from the file "mgGenes.txt".
-#
-``
-#
-#26. Exit the screen.
-## press Q
+
+
+
+
+cut -f 1-4 mgGenes.txt | grep "+" > plus_genes.txt #puts positive strand genes into new file called plus_genes.txt
+
+cut -f 1-4 mgGenes.txt | grep "-" > negative_genes.txt #puts negative strand genes into new file called negative_genes.txt
+
+
+
+
+cat plus_genes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 299
+
+cat negative_genes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 226
+
+    ###Accurately counts number of genes on each strand without having to search for incorrect file names
+
+
+
+
+head -n 250 mgGenes.txt | tail -n 1 #Extracts specific gene from file 
+
+
+
+
+
+###PRESS Q TO EXIT SCREEN
