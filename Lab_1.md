@@ -60,26 +60,21 @@ less mgGenes.txt #peek into selected file
 cat mgGenes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 525
 
 
-
-
-
-
-#
-#15. Count the number of genes in the file "mgGenes.txt".
-#
-`cat mgGenes.txt | grep "MG" | wc -l`
-##525
-#
-#16. List the first 10 and last 10 lines of file "mgGenes.txt".
-#
 `head mgGenes.txt`
-`tail mgGenes.txt`
-#
-#17. Count the no. of genes on positive strand in "mgGenes.txt".
-#
-``cat mgGenes.txt | grep "+" | wc -l``
-##299
-#
+`tail mgGenes.txt` #these lines show the first 10 lines (head) and last 10 lines (tail) of the selected file
+
+
+
+
+cat mgGenes.txt | grep "+" | wc -l #counts number of genes on positive strand in selected file, result is 299
+
+cat mgGenes.txt | grep "-" | wc -l #counts number of genes on negative strand in selected file, result is 227
+
+    ###This would mean that there are 526 genes in this file, which we know to be false due to previously confirming that there are 525 genes in this file
+
+
+
+
 #18. Count the no. of genes on negative strand in "mgGenes.txt".
 #
 `cat mgGenes.txt | grep "-" | wc -l`
