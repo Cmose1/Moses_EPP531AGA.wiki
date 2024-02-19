@@ -72,10 +72,12 @@ spack load diamond #loads diamond for use
 
 
 
+makediamonddb -in zebrafish.1.protein.faa -dbtype prot #makes this file master database for diamond
 
 
 
 
+diamond -query ../Commandline_Lab/Lab1Data/mgProteome.fasta  -db zebrafish.1.protein.faa -out zebravsMG.txt #uses diamond to compare mgProteome.fast to Zebrafish DB
 
 
 
