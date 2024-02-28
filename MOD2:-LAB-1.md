@@ -57,8 +57,9 @@ fastqc *fastq.gz -o Hi-C_fastqc
 
 
 #Load fanasdjfn
-spack list seq
-spack load asfka
+spack list seqtk
+spack load seqtk@1.3%gcc@8.4.1
+
 
 
 #Assemble genome with Hifi data (No Hi-C)
