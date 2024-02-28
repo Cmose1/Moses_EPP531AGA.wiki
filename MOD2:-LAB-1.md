@@ -3,6 +3,7 @@
 mkdir 01_Data
 
 
+
 #Load Hifi data to project directory
 
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/m84109_240206_204137_s2.hifi_reads.bc2017.bam .
@@ -10,11 +11,44 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBi
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/gbru.m84109_240206_204137_s2.hifi_reads.bc2017.bam.md5 .
 
 
+
+
 #Load Hi-C data into project directory 
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R1.fastq.gz .
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R2.fastq.gz .
 
 
+
+
 #
 export PATH=$PATH:/pickett_shared/software/apptainer_unprivileged/bin/
 source ~/.bashrc
+
+
+
+
+#Run to test LongQC
+apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --version
+
+#Run LonQC
+apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/ /sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 4 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
+
+
+
+#Load samtools and convert BAM to Fastq
+
+spack list samtools
+spack load samtools
+
+
+samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtools_HiFI_reads.fq
+
+
+
+
+#To run fastqc on fastq files
+spack list fastqc
+spack load fastqc
+
+mkdir Hi-C_fastqc
+fastqc *fastq.gz -o Hi-C_fastqc
