@@ -56,7 +56,7 @@ fastqc *fastq.gz -o Hi-C_fastqc
 
 
 
-#Load fanasdjfn
+#Load seqtk
 spack list seqtk
 spack load seqtk@1.3%gcc@8.4.1
 
