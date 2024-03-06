@@ -1,5 +1,6 @@
 ``````
-
+#CREATE NEW DIRECTORY FOR TROUBLESHOOTING
+mkdir Troubleshoot_Hifi
 
 #load Hi-C data into new directory 
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R1.fastq.gz .
