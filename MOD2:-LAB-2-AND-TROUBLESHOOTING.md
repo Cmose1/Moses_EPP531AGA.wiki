@@ -1,9 +1,20 @@
 ``````
 
 
+#load Hi-C data into new directory 
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R1.fastq.gz .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R2.fastq.gz .
 
 
 
+
+#load Hifi data into new directory 
+##GROUP 103X
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/sassafras_samtools_HiFI_reads.fq .
+
+
+
+###TROUBLESHOOTING WITH -S AND --HG
 ###103x hifiasm reads with substituted variables
 
 
