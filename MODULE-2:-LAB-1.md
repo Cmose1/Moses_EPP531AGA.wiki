@@ -19,12 +19,17 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R2.fastq.gz .
 ````
 
+# Sassafras Genome Assembly Steps
+## Step One: Quality Control of Hifi Data
 
-
-#
+### Add to bash script
+````
 export PATH=$PATH:/pickett_shared/software/apptainer_unprivileged/bin/
+````
+### Apply Changes
+````
 source ~/.bashrc
-
+````
 
 
 
