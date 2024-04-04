@@ -84,15 +84,16 @@ nano hifiasm.sh
 
 ## Paste the following code into hifiasm.sh to run
 ## Assemble genome with Hifi data (No Hi-C)
-
+````
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_no_Hi-C \
 -t 3 \
 --hg-size 800m \
 sassafras_samtools_HiFI_reads.fq
-
+````
 
 ## Assemble genome with Hifi and Hi-C
+````
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
 -t 3 \
@@ -100,6 +101,7 @@ sassafras_samtools_HiFI_reads.fq
 --h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
 --h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
 sassafras_samtools_HiFI_reads.fq
+````
 
 ### Create Screen and Run Hifiasm.sh
 ````
