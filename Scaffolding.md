@@ -1,23 +1,21 @@
-``````
-##Create new working directory to scaffold assembly
+## Create new working directory to scaffold assembly
+````
 mkdir Juicer
 cd Juicer/
+````
 
-##
-##
-
-##Create sub-directories 
+### Create sub-directories 
+````
 #Hap 1
 mkdir hap1
 cd hap1/
-
+````
+````
 mkdir references
 cd references/
 ln -s Sassafras_CP_MT_filtered.fasta .
+````
 
-##
-##
-##
 
 spack load /be6uuqp
 bwa index Sassafras_CP_MT_filtered.fasta
