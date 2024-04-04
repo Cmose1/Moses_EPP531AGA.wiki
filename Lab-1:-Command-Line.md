@@ -14,13 +14,14 @@ mkdir Commandline_Lab
 
 cd Commandline_Lab 
 
-ls -l #check contents of new directory
+ls -l 
 ````
-
+## Step 3: Create and Write into Text file
+``
 nano Text_1.txt #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
 
-
 ##press crtl-x ##saves .txt file to directory
+``
 
 mv Text_1.txt Myfile_1.txt  #renames file 
 
