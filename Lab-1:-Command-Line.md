@@ -133,4 +133,4 @@ head -n 250 mgGenes.txt | tail -n 1 #Extracts specific gene from file
 
 
 
-###PRESS Q TO EXIT SCREEN
+### PRESS Q TO EXIT SCREEN
