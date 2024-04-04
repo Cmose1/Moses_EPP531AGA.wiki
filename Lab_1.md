@@ -3,18 +3,19 @@
 screen -S LAB_1 
 ````
 
-#####
 
-##  Step 2:
+
+##  Step 2: Create Working Drive for Lab 1
 
 ``````
 cd moses
 
-mkdir Commandline_Lab #create lab 1 directory 
+mkdir Commandline_Lab 
 
-cd Commandline_Lab #change into new directory
+cd Commandline_Lab 
 
 ls -l #check contents of new directory
+````
 
 nano Text_1.txt #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
 
