@@ -1,7 +1,8 @@
 # Step 1: Create New Working Screen
-``````
+``
 screen -S LAB_1 #create new screen
 
+``````
 cd moses
 
 mkdir Commandline_Lab #create lab 1 directory 
