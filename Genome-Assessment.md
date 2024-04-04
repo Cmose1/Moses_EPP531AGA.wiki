@@ -40,7 +40,7 @@ minimap2 -t 5 -x asm5 salbidum_chloroplast.fasta /pickett_sphinx/projects/EPP531
 ````
 
 ## Bring python tools into current directory 
-``
+````
 cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Busco/find_scaffolds_by_paf_coverage.py .
 cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Busco/remove_contigs_by_name.py .
 ````
