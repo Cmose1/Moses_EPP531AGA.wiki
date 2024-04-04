@@ -12,8 +12,6 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/
 ````
 
 
-
-
 ## Load Hifi data into new directory 
 ````
 ##GROUP 103X##
@@ -40,6 +38,7 @@ sassafras_samtools_HiFI_reads.fq \
 
 ````
 #103x_1700_0.5
+#(RAN BY GROUP MEMBER)
 
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C_103x_1700_0.5 \
@@ -54,6 +53,7 @@ sassafras_samtools_HiFI_reads.fq \
 
 ````
 #103x_1700_0.4
+#(RAN BY GROUP MEMBER)
 
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C_103x_1700_0.4 \
@@ -66,5 +66,28 @@ sassafras_samtools_HiFI_reads.fq \
 >& hifiasm_output.txt
 ````
 
+## Convert Hifiasm Output to FASTA file
+````
+# HAP1
+awk '/^S/{print ">"$2;print $3}' \
+Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap1.p_ctg.gfa\
+> Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap1.p_ctg.fasta
+````
+````
+# HAP2
+awk '/^S/{print ">"$2;print $3}' \
+Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap2.p_ctg.gfa\
+> Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap2.p_ctg.fasta
+````
 
-
+## Generate Hifiasm Stats
+````
+/sphinx_local/software/bbmap/stats.sh -Xmx10g \
+in=Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap1.p_ctg.fasta \
+> Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap1.p_ctg.stats.txt
+````
+````
+/sphinx_local/software/bbmap/stats.sh -Xmx10g \
+in=Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap2.p_ctg.fasta \
+> Sassafras_V1.0_with_Hi-C_103x_1700_0.45.hic.hap2.p_ctg.stats.txt
+````
