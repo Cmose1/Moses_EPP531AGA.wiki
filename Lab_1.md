@@ -2,6 +2,7 @@
 ````
 screen -S LAB_1 
 
+#####
 
 ##  Step 2:
 
