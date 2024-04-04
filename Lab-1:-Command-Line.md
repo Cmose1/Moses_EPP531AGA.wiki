@@ -79,46 +79,55 @@ less mgGenes.txt #peek into selected file
 cat mgGenes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 525
 ````
 
+## Step 16: Show first and last 10 lines of mgGenes.txt
+````
+head mgGenes.txt
+tail mgGenes.txt 
+````
 
-`head mgGenes.txt`
-`tail mgGenes.txt` #these lines show the first 10 lines (head) and last 10 lines (tail) of the selected file
 
 
-
-
+## Step 17 - 18: Count number of genes on positive and negative strands
+````
 cat mgGenes.txt | grep "+" | wc -l #counts number of genes on positive strand in selected file, result is 299
 
 cat mgGenes.txt | grep "-" | wc -l #counts number of genes on negative strand in selected file, result is 227
+````
 
-    ###This would mean that there are 526 genes in this file, which we know to be false due to previously confirming that there are 525 genes in this file
+### This would indicate that there are 526 genes in this file, which we know to be false due to previously confirming that there are 525 genes in this file
 
-
+## Step 20: Locate the flaw
+````
 cut -f 5 mgGenes.txt |grep "-" #A gene has "-" in its name which causes the error
+````
 
+## Step 21: Edit file to correct flaw
+````
 nano mgGenes.txt #offending get is Mg_473, change gene name and remove dash
+````
 
-
-
-
-
-
+## Step 22 - 23: Extract positive and negative strands and store into new separate files
+````
 cut -f 1-4 mgGenes.txt | grep "+" > plus_genes.txt #puts positive strand genes into new file called plus_genes.txt
 
 cut -f 1-4 mgGenes.txt | grep "-" > negative_genes.txt #puts negative strand genes into new file called negative_genes.txt
+````
 
 
-
-
+## Step 24: Count number of files in each folder
+````
 cat plus_genes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 299
 
 cat negative_genes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 226
 
     ###Accurately counts number of genes on each strand without having to search for incorrect file names
+````
 
 
-
-
+## Step 25: Extract Line 250 from mgGenes.txt
+````
 head -n 250 mgGenes.txt | tail -n 1 #Extracts specific gene from file 
+````
 
 
 
