@@ -68,9 +68,11 @@ fastqc *fastq.gz -o Hi-C_fastqc
 
 
 ## Downsample Hifi Reads to Assigned Coverage
+
 ````
 spack list seqtk
 spack load seqtk@1.3%gcc@8.4.1
+````
 ````
 seqtk sample -s100 sassafras_samtools_HiFI_reads.fq 4762412 > sassafras_hifi_90x.fq
 ````
