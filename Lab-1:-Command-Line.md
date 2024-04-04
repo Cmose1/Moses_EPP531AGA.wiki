@@ -16,30 +16,34 @@ cd Commandline_Lab
 
 ls -l 
 ````
-## Step 3: Create and Write into Text file
+
+## Step 3 - 6: Create and Write into Text file, Then Save that File
 ````
 nano Text_1.txt #create new .txt file in directory. Write "Welcome to Applied Genome Analytics" into it.
 
 ##press crtl-x ##saves .txt file to directory
 ````
-
+## Step 7: Rename Txt File
+````
 mv Text_1.txt Myfile_1.txt  #renames file 
+````
 
-scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt . #exports file to local computer ##BE SURE TO INCLUDE PERIOD AT THE END OF THIS LINE
+## Step 8-9: Export this file to desktop
+````
+scp cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/Myfile_1.txt . 
+rm Myfile_1.txt 
+````
 
-rm Myfile_1.txt #deletes file from project directory
-
-
-###TO IMPORT FILE FROM DESKTOP 
-
-   ##check file is on desktop 
-
-      ##open new terminal connected to mobaxterm home directory
+## Step 10: Import file to Lab Directory from desktop
+````
+##check file is on desktop 
+##open new terminal connected to mobaxterm home directory
 
 cd Desktop
 
-scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #downloads file from local computer and 
-stores in specified directory
+scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ 
+
+````
 
 
 
