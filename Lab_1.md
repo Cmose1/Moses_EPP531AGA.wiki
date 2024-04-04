@@ -1,8 +1,8 @@
-# Step 1: Create New Working Screen
+## Step 1: Create New Working Screen
 
 'screen -S LAB_1 #create new screen'
 
-# Step 2:
+##  Step 2:
 ``````
 cd moses
 
