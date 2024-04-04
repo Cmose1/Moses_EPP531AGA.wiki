@@ -7,7 +7,7 @@ screen -S LAB_1
 
 ##  Step 2: Create Working Drive for Lab 1
 
-``````
+````
 cd moses
 
 mkdir Commandline_Lab 
