@@ -1,6 +1,7 @@
 ## Step 1: Create New Working Screen
 ````
 screen -S LAB_1 
+````
 
 #####
 
