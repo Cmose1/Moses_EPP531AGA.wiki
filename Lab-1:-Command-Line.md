@@ -52,25 +52,32 @@ scp Myfile_1.txt cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/m
 
 
 
-##To import data into project directory, first enter terminal previously set to "desktop" directory
+## Step 12: Import Data from Desktop
+````
+scp -r Lab1Data cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ 
 
-scp -r Lab1Data cmoses6@spinx.ag.utk.edu: /pickett_sphinx/projects/EPP531_AGA/moses/Commandline_Lab/ #loads files from desktop to project directory
+````
 
-
-
-##RETURN TO SPHINX TERMINAL
-
-
-
+## RETURN TO SPHINX TERMINAL
+````
 pwd #check that you have returned to correct project directory
+````
 
-ls | wc -l #Counts the number of files in the data folder
+## Step 13: Count number of files in data folder
+````
+ls | wc -l 
+````
 
+## Step 14: Peek into Folder
+````
 less mgGenes.txt #peek into selected file
+````
 
 
-
+## Step 15: Count genes in file "mgGenes.txt"
+````
 cat mgGenes.txt | grep "MG" | wc -l #count number of genes in selected file, result is 525
+````
 
 
 `head mgGenes.txt`
