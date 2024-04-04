@@ -64,6 +64,6 @@ python3 find_scaffolds_by_paf_coverage.py Sassafras_cp_alignment.paf > Alignment
 ##
 
 # Remove mapping contigs to filter fasta file 
-python remove_contigs_by_name.py Alignment_list.txt Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta
-mv assembly.fasta assembly-CP_filtered.fasta
+python remove_contigs_by_name.py Sassafras_cp_alignment_list.txt /pickett_sphinx/projects/EPP531_AGA/turner/M2Lab2/analysis/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta
+mv /pickett_sphinx/projects/EPP531_AGA/turner/M2Lab2/analysis/Sassafras_V1.0_with_Hi-C_0.5.hic.hap1.p_ctg.fasta.filtered ./Sassafras_CP_filtered.fasta
 
