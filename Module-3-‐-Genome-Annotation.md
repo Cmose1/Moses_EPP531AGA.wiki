@@ -38,7 +38,9 @@ Redbud_Genome_Hap2.fasta \
 >& Redbud_1.0.0_RMasker.out
 ````
 
-## Make new text file
+
+## Download RNAseq data from NCBI
+# Make new text file
 ````
 nano SRR-accession list.txt 
 ````
