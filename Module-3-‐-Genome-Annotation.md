@@ -43,7 +43,7 @@ Redbud_Genome_Hap2.fasta \
 
 ###  Make new text file
 ````
-nano SRR-accession list.txt 
+nano srr-accession.txt 
 ````
 ````
 #add following script
@@ -60,4 +60,6 @@ do
     prefetch $i && fasterq-dump $i
 done
 ````
+
+
 
