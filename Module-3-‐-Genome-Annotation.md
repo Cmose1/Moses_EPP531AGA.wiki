@@ -36,5 +36,15 @@ cat /pickett_shared/software/RepeatMasker/Libraries/eudicotyledons-rm.fa /picket
 -gff \
 Redbud_Genome_Hap2.fasta \
 >& Redbud_1.0.0_RMasker.out
+````
 
-
+## Make new text file
+````
+nano SRR-accession list.txt 
+````
+````
+#add following script
+SRR10584713
+SRR21411472
+SRR21411471
+````
