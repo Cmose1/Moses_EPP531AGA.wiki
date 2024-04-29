@@ -40,7 +40,7 @@ Redbud_Genome_Hap2.fasta \
 
 
 ## Download RNAseq data from NCBI
-# Make new text file
+####  Make new text file
 ````
 nano SRR-accession list.txt 
 ````
