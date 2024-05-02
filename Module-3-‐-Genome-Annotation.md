@@ -2,6 +2,7 @@
 ## Make New Directory 
 ````
 mkdir annotation
+cd annotation
 ````
 ## Link Redbud Genome into directory 
 ````
@@ -51,7 +52,7 @@ SRR10584713
 SRR21411472
 SRR21411471
 ````
-### Download Data
+### Download RNAseq Data
 ````
 spack load sratoolkit
 
